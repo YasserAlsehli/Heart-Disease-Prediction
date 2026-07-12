@@ -31,8 +31,8 @@ def train_model(data):
 
     model = RandomForestClassifier(
         n_estimators=300,
-        random_state=42,
-        max_depth=6
+        random_state=42
+        
     )
     model.fit(X_train, y_train)
 
