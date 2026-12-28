@@ -3,7 +3,7 @@
 [Analysis notebook](Heart_Disease_Prediction.ipynb) · [Team dashboard on Streamlit](https://heart-disease-dashboard-eqneafuasvfeyt37k8tsrx.streamlit.app/Prediction) · [Team presentation](docs/team-presentation.pdf) · [Source dataset](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset/data)
 
 **Data Analysis with Python Bootcamp · June 2026**  
-A collaboration between Youtec (يوتيك) and the Saudi Digital Academy (الأكاديمية السعودية الرقمية).
+A collaboration between the Saudi Digital Academy (الأكاديمية السعودية الرقمية) and نيوتك.
 
 **Yasser Alsehli · Team Lead · Bootcamp Star (نجم المعسكر)**
 
