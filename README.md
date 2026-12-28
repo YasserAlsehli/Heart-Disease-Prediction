@@ -2,19 +2,26 @@
 
 [Analysis notebook](Heart_Disease_Prediction.ipynb) · [Team dashboard on Streamlit](https://heart-disease-dashboard-eqneafuasvfeyt37k8tsrx.streamlit.app/Prediction) · [Team presentation](docs/team-presentation.pdf) · [Source dataset](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset/data)
 
-**Data Analysis Bootcamp · Team project · June 2026**
+**Data Analysis with Python Bootcamp · June 2026**  
+A collaboration between Youtec (يوتيك) and the Saudi Digital Academy (الأكاديمية السعودية الرقمية).
 
-Of 1,025 rows in the source file, 723 were exact duplicates. We removed them before splitting the data so identical records would not appear in both training and test sets. The remaining 302 rows contained 13 features and one target label.
+**Yasser Alsehli · Team Lead · Bootcamp Star (نجم المعسكر)**
 
-## My role
+## Project overview
 
-I led the team, sourced the dataset, explored and cleaned the data, calculated descriptive statistics and created the visualizations. I also reviewed the team’s work.
+Our team explored how clinical measurements varied across heart disease labels and compared two models for predicting those labels. We presented the analysis in an interactive Streamlit dashboard. On the same 61 test records, the random forest classified 51 correctly (83.61%) and the decision tree classified 45 correctly (73.77%).
 
-A teammate trained and evaluated the prediction models. Two teammates developed the linked Streamlit dashboard, and another teammate wrote the report. The dashboard runs on Streamlit. This repository links to it and contains the analysis and model training code.
+## My role as team lead
+
+I sourced the dataset, explored and cleaned the data, calculated descriptive statistics and created the charts. I also reviewed each teammate’s work across modeling, reporting and dashboard development. I received the **Bootcamp Star (نجم المعسكر)** recognition during the program.
+
+One teammate trained and evaluated the models, two built the Streamlit dashboard and another wrote the report. This repository contains the analysis and model training notebook, the cleaned data and the team presentation. The dashboard is linked above.
 
 ## Exploring the data
 
-The [notebook](Heart_Disease_Prediction.ipynb) preserves the project code and outputs from Colab. The introductory Colab tutorial has been removed.
+Of 1,025 rows in the source file, 723 were exact duplicates. We removed them before splitting the data so identical records would not appear in both training and test sets. The remaining 302 rows contained 13 features and one target label.
+
+The [notebook](Heart_Disease_Prediction.ipynb) preserves the project code and outputs from Colab.
 
 | Question | Finding |
 | --- | --- |
