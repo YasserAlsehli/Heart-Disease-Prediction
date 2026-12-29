@@ -1,6 +1,17 @@
 # Heart Disease Prediction with Python
 
-[Analysis notebook](Heart_Disease_Prediction.ipynb) · [Team dashboard on Streamlit](https://heart-disease-dashboard-eqneafuasvfeyt37k8tsrx.streamlit.app/Prediction) · [Team presentation](docs/team-presentation.pdf) · [Source dataset](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset/data)
+<div dir="rtl"><strong>التنبؤ بأمراض القلب باستخدام بايثون</strong></div>
+
+**[Team dashboard · لوحة الفريق](https://heart-disease-dashboard-eqneafuasvfeyt37k8tsrx.streamlit.app/Prediction)** · [Notebook · دفتر التحليل](Heart_Disease_Prediction.ipynb) · [Slides · العرض](docs/team-presentation.pdf) · [Data · البيانات](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset/data)
+
+Python · Pandas · Scikit-learn · Streamlit
+
+---
+
+<details>
+<summary><strong>🇬🇧 English — Click to expand</strong></summary>
+
+<div dir="ltr">
 
 **Data Analysis with Python Bootcamp · June 2026**  
 A collaboration between the Saudi Digital Academy (الأكاديمية السعودية الرقمية) and نيوتك.
@@ -44,10 +55,10 @@ The random forest classified six more test records correctly on this split.
 
 ## Tools and technologies
 
-- **Python, Pandas and NumPy:** data preparation and analysis.
-- **Matplotlib and Seaborn:** charts and data visualization.
-- **Scikit-learn:** training and evaluating the classifiers.
-- **Streamlit:** the team's interactive dashboard.
+- **Python, Pandas and NumPy** — data preparation and analysis.
+- **Matplotlib and Seaborn** — charts and data visualization.
+- **Scikit-learn** — training and evaluating the classifiers.
+- **Streamlit** — the team's interactive dashboard.
 
 ## Project scope
 
@@ -59,3 +70,75 @@ This project is for education only. Use fictional inputs for demonstrations.
 2. Place it alongside `Heart_Disease_Prediction.ipynb`, or upload it to the session files in Google Colab.
 3. For a local environment, install the dependencies with `python -m pip install -r requirements.txt` and open the notebook in Jupyter.
 4. Run the cells in order. After cleaning, compare the result with [cleaned_heart.csv](cleaned_heart.csv), which contains the 302 distinct rows.
+
+</div>
+
+</details>
+
+<details>
+<summary><strong>🇸🇦 العربية — اضغط لاستعراض التفاصيل</strong></summary>
+
+<div dir="rtl">
+
+**معسكر تحليل البيانات باستخدام بايثون · يونيو 2026**
+
+بالتعاون بين الأكاديمية السعودية الرقمية ونيوتك.
+
+**ياسر السهلي · قائد الفريق · نجم المعسكر**
+
+## نبذة عن المشروع
+
+درسنا اختلاف القياسات السريرية بين فئتي البيانات وقارنّا قدرة نموذجين على التنبؤ بالفئة المسجلة لكل حالة. عرضنا النتائج في لوحة تفاعلية باستخدام Streamlit. من أصل 61 سجلًا في الاختبار، صنّف نموذج الغابة العشوائية 51 سجلًا بشكل صحيح، مقابل 45 لشجرة القرار.
+
+## دوري في المشروع والتكريم
+
+تولّيت قيادة الفريق وجمع البيانات واستكشافها وتنظيفها، وحساب الإحصاءات الوصفية وتصميم الرسوم البيانية. وراجعت أعمال الفريق في النمذجة وإعداد التقرير وتطوير اللوحة. حصلت خلال البرنامج على لقب **نجم المعسكر**.
+
+تولّى أحد أعضاء الفريق تدريب النموذجين وتقييمهما، وطوّرت زميلتان لوحة Streamlit، وأعدّ عضو آخر التقرير. يضم المستودع دفتر التحليل وتدريب النماذج والبيانات المنظّفة وعرض الفريق، ورابط اللوحة متاح أعلى الصفحة.
+
+## منهجية العمل
+
+وجدنا 723 صفًا مكررًا بالكامل من أصل 1,025 صفًا. حذفنا التكرارات قبل التقسيم لتجنّب ظهور السجل نفسه في بيانات التدريب والاختبار. تبقّى 302 سجل، في كل منها 13 متغيّرًا وفئة مستهدفة.
+
+يحفظ [دفتر التحليل](Heart_Disease_Prediction.ipynb) الكود ومخرجات التشغيل في Google Colab.
+
+| السؤال | النتيجة |
+| --- | --- |
+| هل توجد قيم مفقودة؟ | لم يرصد Pandas قيمًا مفقودة في الملف الأصلي. |
+| كيف توزّعت الفئتان؟ | 164 سجلًا للفئة 1 (54.3%) و138 سجلًا للفئة 0 (45.7%). |
+| كيف اختلف العمر بين الفئتين؟ | بلغ متوسط العمر 52.6 سنة للفئة 1 و56.6 سنة للفئة 0. |
+
+توضّح الرسوم عدد السجلات في كل فئة وتوزيع الأعمار والكوليسترول حسب الفئة والارتباطات بين المتغيّرات. تقتصر المقارنات على هذه العيّنة.
+
+## النتائج
+
+استخدمنا التقسيم نفسه للنموذجين، بنسبة 80% للتدريب و20% للاختبار، وثبّتنا البذرة العشوائية عند 42.
+
+| النموذج | التنبؤات الصحيحة | دقة الاختبار |
+| --- | ---: | ---: |
+| شجرة القرار | 45 من 61 | 73.77% |
+| الغابة العشوائية (100 شجرة) | 51 من 61 | 83.61% |
+
+صنّفت الغابة العشوائية ستة سجلات إضافية بشكل صحيح في هذا الاختبار.
+
+## الأدوات والتقنيات
+
+- استخدمنا Python وPandas وNumPy لتجهيز البيانات وتحليلها.
+- صمّمنا الرسوم باستخدام Matplotlib وSeaborn.
+- درّبنا النموذجين وقيّمناهما باستخدام Scikit-learn.
+- بنى الفريق اللوحة التفاعلية باستخدام Streamlit.
+
+## نطاق الاستخدام
+
+هذا مشروع تعليمي فقط. استخدم بيانات افتراضية عند تجربة اللوحة.
+
+## تشغيل دفتر التحليل
+
+1. حمّل ملف `heart.csv` الأصلي الذي يضم 1,025 صفًا من [Kaggle](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset/data).
+2. ضع الملف بجانب `Heart_Disease_Prediction.ipynb` أو ارفعه إلى ملفات الجلسة في Google Colab.
+3. للتشغيل محليًا، ثبّت المتطلبات بالأمر `python -m pip install -r requirements.txt`، ثم افتح الدفتر في Jupyter.
+4. شغّل الخلايا بالترتيب وقارن الناتج بملف [البيانات المنظّفة](cleaned_heart.csv) الذي يحتوي على 302 سجل فريد.
+
+</div>
+
+</details>
